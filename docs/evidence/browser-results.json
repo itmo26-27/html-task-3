@@ -1,0 +1,565 @@
+{
+  "environment": {
+    "browser": "158.0.8127.36",
+    "viewport": "1280x1000 CSS px, DPR 1",
+    "cpu": "No throttling",
+    "network": "No throttling",
+    "images": "disabled for layout series",
+    "cache": "disabled for layout series (page reloaded before each run)"
+  },
+  "layout": {
+    "fixed": [
+      {
+        "run": 1,
+        "layoutSelfMs": 53.119,
+        "layoutEvents": 1,
+        "layoutDurationMs": 53.152,
+        "trace": "docs/evidence/fixed-layout-1.json"
+      },
+      {
+        "run": 2,
+        "layoutSelfMs": 57.262,
+        "layoutEvents": 1,
+        "layoutDurationMs": 57.29,
+        "trace": "docs/evidence/fixed-layout-2.json"
+      },
+      {
+        "run": 3,
+        "layoutSelfMs": 54.857,
+        "layoutEvents": 1,
+        "layoutDurationMs": 54.891000000000005,
+        "trace": "docs/evidence/fixed-layout-3.json"
+      },
+      {
+        "run": 4,
+        "layoutSelfMs": 54.235,
+        "layoutEvents": 1,
+        "layoutDurationMs": 54.257,
+        "trace": "docs/evidence/fixed-layout-4.json"
+      },
+      {
+        "run": 5,
+        "layoutSelfMs": 54.599,
+        "layoutEvents": 1,
+        "layoutDurationMs": 54.641000000000005,
+        "trace": "docs/evidence/fixed-layout-5.json"
+      }
+    ],
+    "starter": [
+      {
+        "run": 1,
+        "layoutSelfMs": 4413.942,
+        "layoutEvents": 2002,
+        "layoutDurationMs": 4450.016,
+        "trace": "docs/evidence/starter-layout-1.json"
+      },
+      {
+        "run": 2,
+        "layoutSelfMs": 4445.179,
+        "layoutEvents": 2002,
+        "layoutDurationMs": 4482.071999999999,
+        "trace": "docs/evidence/starter-layout-2.json"
+      },
+      {
+        "run": 3,
+        "layoutSelfMs": 4546.204,
+        "layoutEvents": 2002,
+        "layoutDurationMs": 4582.875,
+        "trace": "docs/evidence/starter-layout-3.json"
+      },
+      {
+        "run": 4,
+        "layoutSelfMs": 4390.202,
+        "layoutEvents": 2002,
+        "layoutDurationMs": 4427.7210000000005,
+        "trace": "docs/evidence/starter-layout-4.json"
+      },
+      {
+        "run": 5,
+        "layoutSelfMs": 4577.98,
+        "layoutEvents": 2002,
+        "layoutDurationMs": 4615.008000000001,
+        "trace": "docs/evidence/starter-layout-5.json"
+      }
+    ],
+    "fixedMedianMs": 54.599,
+    "starterMedianMs": 4445.179
+  },
+  "scenarios": {
+    "normal": {
+      "earlyState": {
+        "analyticsLoaded": true,
+        "imageComplete": true,
+        "fontStatus": "loaded"
+      },
+      "early": {
+        "title": {
+          "x": 120,
+          "y": 163.1875,
+          "width": 1040,
+          "height": 156
+        },
+        "intro": {
+          "x": 120,
+          "y": 339.1875,
+          "width": 660,
+          "height": 51.1875
+        },
+        "toolbar": {
+          "x": 120,
+          "y": 799.96875,
+          "width": 1040,
+          "height": 101.984375
+        },
+        "firstCard": {
+          "x": 120,
+          "y": 951.546875,
+          "width": 1040,
+          "height": 230.65625
+        }
+      },
+      "late": {
+        "title": {
+          "x": 120,
+          "y": 163.1875,
+          "width": 1040,
+          "height": 156
+        },
+        "intro": {
+          "x": 120,
+          "y": 339.1875,
+          "width": 660,
+          "height": 51.1875
+        },
+        "toolbar": {
+          "x": 120,
+          "y": 799.96875,
+          "width": 1040,
+          "height": 101.984375
+        },
+        "firstCard": {
+          "x": 120,
+          "y": 951.546875,
+          "width": 1040,
+          "height": 230.65625
+        }
+      },
+      "maxShift": 0,
+      "before": {
+        "initCount": "1",
+        "view": "detailed",
+        "cards": 1000,
+        "measures": 0,
+        "textLength": 258015,
+        "resources": [
+          {
+            "name": "/css/site.css?scenario=normal",
+            "duration": 24,
+            "transferSize": 4347
+          },
+          {
+            "name": "/js/analytics.js?scenario=normal",
+            "duration": 105,
+            "transferSize": 527
+          },
+          {
+            "name": "/js/tools.js?scenario=normal",
+            "duration": 40,
+            "transferSize": 600
+          },
+          {
+            "name": "/js/app.js?scenario=normal",
+            "duration": 170,
+            "transferSize": 2338
+          },
+          {
+            "name": "/assets/campus.svg?scenario=normal",
+            "duration": 84,
+            "transferSize": 1458
+          },
+          {
+            "name": "/assets/PTSerif-Regular.ttf?scenario=normal",
+            "duration": 140,
+            "transferSize": 359348
+          }
+        ]
+      },
+      "compact": {
+        "view": "compact",
+        "wholeSummaryHidden": true,
+        "cards": 1000,
+        "measures": 1,
+        "textLength": 258015,
+        "widthRatio": 0.8399939903846154,
+        "leftAligned": true,
+        "detailedPressed": "false",
+        "compactPressed": "true"
+      },
+      "detailed": {
+        "view": "detailed",
+        "allPartsVisible": true,
+        "allPartsNested": true,
+        "cards": 1000,
+        "measures": 2,
+        "textLength": 258015,
+        "widthRatio": 1
+      },
+      "errors": []
+    },
+    "slow": {
+      "earlyState": {
+        "analyticsLoaded": false,
+        "imageComplete": false,
+        "fontStatus": "loading"
+      },
+      "early": {
+        "title": {
+          "x": 120,
+          "y": 163.1875,
+          "width": 1040,
+          "height": 156
+        },
+        "intro": {
+          "x": 120,
+          "y": 339.1875,
+          "width": 660,
+          "height": 51.1875
+        },
+        "toolbar": {
+          "x": 120,
+          "y": 799.96875,
+          "width": 1040,
+          "height": 101.984375
+        },
+        "firstCard": {
+          "x": 120,
+          "y": 951.546875,
+          "width": 1040,
+          "height": 230.65625
+        }
+      },
+      "late": {
+        "title": {
+          "x": 120,
+          "y": 163.1875,
+          "width": 1040,
+          "height": 156
+        },
+        "intro": {
+          "x": 120,
+          "y": 339.1875,
+          "width": 660,
+          "height": 51.1875
+        },
+        "toolbar": {
+          "x": 120,
+          "y": 799.96875,
+          "width": 1040,
+          "height": 101.984375
+        },
+        "firstCard": {
+          "x": 120,
+          "y": 951.546875,
+          "width": 1040,
+          "height": 230.65625
+        }
+      },
+      "maxShift": 0,
+      "before": {
+        "initCount": "1",
+        "view": "detailed",
+        "cards": 1000,
+        "measures": 0,
+        "textLength": 258015,
+        "resources": [
+          {
+            "name": "/css/site.css?scenario=slow",
+            "duration": 106,
+            "transferSize": 4345
+          },
+          {
+            "name": "/js/tools.js?scenario=slow",
+            "duration": 89,
+            "transferSize": 600
+          },
+          {
+            "name": "/js/analytics.js?scenario=slow",
+            "duration": 8005,
+            "transferSize": 527
+          },
+          {
+            "name": "/js/app.js?scenario=slow",
+            "duration": 169,
+            "transferSize": 2338
+          },
+          {
+            "name": "/assets/campus.svg?scenario=slow",
+            "duration": 3806,
+            "transferSize": 1458
+          },
+          {
+            "name": "/assets/PTSerif-Regular.ttf?scenario=slow",
+            "duration": 2300,
+            "transferSize": 359348
+          }
+        ]
+      },
+      "compact": {
+        "view": "compact",
+        "wholeSummaryHidden": true,
+        "cards": 1000,
+        "measures": 1,
+        "textLength": 258015,
+        "widthRatio": 0.8399939903846154,
+        "leftAligned": true,
+        "detailedPressed": "false",
+        "compactPressed": "true"
+      },
+      "detailed": {
+        "view": "detailed",
+        "allPartsVisible": true,
+        "allPartsNested": true,
+        "cards": 1000,
+        "measures": 2,
+        "textLength": 258015,
+        "widthRatio": 1
+      },
+      "errors": []
+    },
+    "race": {
+      "earlyState": {
+        "analyticsLoaded": true,
+        "imageComplete": false,
+        "fontStatus": "loading"
+      },
+      "early": {
+        "title": {
+          "x": 120,
+          "y": 163.1875,
+          "width": 1040,
+          "height": 156
+        },
+        "intro": {
+          "x": 120,
+          "y": 339.1875,
+          "width": 660,
+          "height": 51.1875
+        },
+        "toolbar": {
+          "x": 120,
+          "y": 799.96875,
+          "width": 1040,
+          "height": 101.984375
+        },
+        "firstCard": {
+          "x": 120,
+          "y": 951.546875,
+          "width": 1040,
+          "height": 230.65625
+        }
+      },
+      "late": {
+        "title": {
+          "x": 120,
+          "y": 163.1875,
+          "width": 1040,
+          "height": 156
+        },
+        "intro": {
+          "x": 120,
+          "y": 339.1875,
+          "width": 660,
+          "height": 51.1875
+        },
+        "toolbar": {
+          "x": 120,
+          "y": 799.96875,
+          "width": 1040,
+          "height": 101.984375
+        },
+        "firstCard": {
+          "x": 120,
+          "y": 951.546875,
+          "width": 1040,
+          "height": 230.65625
+        }
+      },
+      "maxShift": 0,
+      "before": {
+        "initCount": "1",
+        "view": "detailed",
+        "cards": 1000,
+        "measures": 2,
+        "textLength": 258015,
+        "resources": [
+          {
+            "name": "/css/site.css?scenario=race",
+            "duration": 24,
+            "transferSize": 4345
+          },
+          {
+            "name": "/js/analytics.js?scenario=race",
+            "duration": 105,
+            "transferSize": 527
+          },
+          {
+            "name": "/js/app.js?scenario=race",
+            "duration": 28,
+            "transferSize": 2338
+          },
+          {
+            "name": "/assets/campus.svg?scenario=race",
+            "duration": 804,
+            "transferSize": 1458
+          },
+          {
+            "name": "/assets/PTSerif-Regular.ttf?scenario=race",
+            "duration": 449,
+            "transferSize": 359348
+          }
+        ]
+      },
+      "compact": {
+        "view": "compact",
+        "wholeSummaryHidden": true,
+        "cards": 1000,
+        "measures": 3,
+        "textLength": 258015,
+        "widthRatio": 0.8399939903846154,
+        "leftAligned": true,
+        "detailedPressed": "false",
+        "compactPressed": "true"
+      },
+      "detailed": {
+        "view": "detailed",
+        "allPartsVisible": true,
+        "allPartsNested": true,
+        "cards": 1000,
+        "measures": 4,
+        "textLength": 258015,
+        "widthRatio": 1
+      },
+      "errors": []
+    },
+    "reverse": {
+      "earlyState": {
+        "analyticsLoaded": false,
+        "imageComplete": true,
+        "fontStatus": "loading"
+      },
+      "early": {
+        "title": {
+          "x": 120,
+          "y": 163.1875,
+          "width": 1040,
+          "height": 156
+        },
+        "intro": {
+          "x": 120,
+          "y": 339.1875,
+          "width": 660,
+          "height": 51.1875
+        },
+        "toolbar": {
+          "x": 120,
+          "y": 799.96875,
+          "width": 1040,
+          "height": 101.984375
+        },
+        "firstCard": {
+          "x": 120,
+          "y": 951.546875,
+          "width": 1040,
+          "height": 230.65625
+        }
+      },
+      "late": {
+        "title": {
+          "x": 120,
+          "y": 163.1875,
+          "width": 1040,
+          "height": 156
+        },
+        "intro": {
+          "x": 120,
+          "y": 339.1875,
+          "width": 660,
+          "height": 51.1875
+        },
+        "toolbar": {
+          "x": 120,
+          "y": 799.96875,
+          "width": 1040,
+          "height": 101.984375
+        },
+        "firstCard": {
+          "x": 120,
+          "y": 951.546875,
+          "width": 1040,
+          "height": 230.65625
+        }
+      },
+      "maxShift": 0,
+      "before": {
+        "initCount": "1",
+        "view": "detailed",
+        "cards": 1000,
+        "measures": 0,
+        "textLength": 258015,
+        "resources": [
+          {
+            "name": "/css/site.css?scenario=reverse",
+            "duration": 103,
+            "transferSize": 4348
+          },
+          {
+            "name": "/js/analytics.js?scenario=reverse",
+            "duration": 2604,
+            "transferSize": 527
+          },
+          {
+            "name": "/js/tools.js?scenario=reverse",
+            "duration": 39,
+            "transferSize": 600
+          },
+          {
+            "name": "/js/app.js?scenario=reverse",
+            "duration": 1109,
+            "transferSize": 2338
+          },
+          {
+            "name": "/assets/campus.svg?scenario=reverse",
+            "duration": 304,
+            "transferSize": 1458
+          },
+          {
+            "name": "/assets/PTSerif-Regular.ttf?scenario=reverse",
+            "duration": 2099,
+            "transferSize": 359348
+          }
+        ]
+      },
+      "compact": {
+        "view": "compact",
+        "wholeSummaryHidden": true,
+        "cards": 1000,
+        "measures": 1,
+        "textLength": 258015,
+        "widthRatio": 0.8399939903846154,
+        "leftAligned": true,
+        "detailedPressed": "false",
+        "compactPressed": "true"
+      },
+      "detailed": {
+        "view": "detailed",
+        "allPartsVisible": true,
+        "allPartsNested": true,
+        "cards": 1000,
+        "measures": 2,
+        "textLength": 258015,
+        "widthRatio": 1
+      },
+      "errors": []
+    }
+  }
+}
